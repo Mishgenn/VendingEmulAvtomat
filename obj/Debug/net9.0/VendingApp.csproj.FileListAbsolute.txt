@@ -1,0 +1,14 @@
+C:\Users\79537\VendingApp\bin\Debug\net9.0\VendingApp.exe
+C:\Users\79537\VendingApp\bin\Debug\net9.0\VendingApp.deps.json
+C:\Users\79537\VendingApp\bin\Debug\net9.0\VendingApp.runtimeconfig.json
+C:\Users\79537\VendingApp\bin\Debug\net9.0\VendingApp.dll
+C:\Users\79537\VendingApp\bin\Debug\net9.0\VendingApp.pdb
+C:\Users\79537\VendingApp\obj\Debug\net9.0\VendingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\79537\VendingApp\obj\Debug\net9.0\VendingApp.AssemblyInfoInputs.cache
+C:\Users\79537\VendingApp\obj\Debug\net9.0\VendingApp.AssemblyInfo.cs
+C:\Users\79537\VendingApp\obj\Debug\net9.0\VendingApp.csproj.CoreCompileInputs.cache
+C:\Users\79537\VendingApp\obj\Debug\net9.0\VendingApp.dll
+C:\Users\79537\VendingApp\obj\Debug\net9.0\refint\VendingApp.dll
+C:\Users\79537\VendingApp\obj\Debug\net9.0\VendingApp.pdb
+C:\Users\79537\VendingApp\obj\Debug\net9.0\VendingApp.genruntimeconfig.cache
+C:\Users\79537\VendingApp\obj\Debug\net9.0\ref\VendingApp.dll
